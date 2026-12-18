@@ -1,0 +1,14 @@
+   1  ip addr
+   2  ifconfig
+   3  nmap --version
+   4  nmap -h
+   5  nmap -sn 10.91.175.148
+   6  nmap -sn 10.91.175.0/24
+   7  nmap -p 22,80,443,8080,21,23 10.91.175.148
+   8  nmap -sv -p 22,80,443,8080,21,23 10.91.175.148
+   9  nmap -sV -p 22,80,443,8080,21,23 10.91.175.148
+   10  ls
+   11  nmap -sV -p 22,80,443,8080,21,23 10.91.175.148 -oN mission01.txt
+   12  ls
+   13  cat mission01.txt
+   14  history
